@@ -1,0 +1,299 @@
+{
+  "receipt_sha256": "96caf9fa32112d3d1e89424a90e800ebf92802291fe5080478d566031d45c7f2",
+  "strata": [
+    {
+      "case": "missing field",
+      "n": 30,
+      "supported": 30,
+      "unsupported": 0,
+      "harmful": 0,
+      "missed": 0,
+      "no_verified_repair": 0,
+      "retain": 0,
+      "tied": 30,
+      "mean": {
+        "retain": 1.3140352573210476,
+        "selected": 0.042157996142929505,
+        "reset": 1.3970636165008716,
+        "refit": 1.3290755203670566,
+        "expand": 1.3341505112301328,
+        "request": 0.042157996142929505,
+        "request+expand": 0.042293879875840525,
+        "latest label": 4.287796989021431
+      },
+      "actions": {
+        "retain": 0,
+        "reset": 0,
+        "refit": 0,
+        "expand": 0,
+        "request": 30,
+        "request+expand": 0,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "interaction",
+      "n": 30,
+      "supported": 30,
+      "unsupported": 0,
+      "harmful": 0,
+      "missed": 0,
+      "no_verified_repair": 0,
+      "retain": 0,
+      "tied": 30,
+      "mean": {
+        "retain": 1.174825916158398,
+        "selected": 0.04218233461737402,
+        "reset": 1.2468719490634272,
+        "refit": 1.1921688071538665,
+        "expand": 0.04218233461737402,
+        "request": 1.2012240401978285,
+        "request+expand": 0.04238742066857113,
+        "latest label": 4.19275209433165
+      },
+      "actions": {
+        "retain": 0,
+        "reset": 0,
+        "refit": 0,
+        "expand": 30,
+        "request": 0,
+        "request+expand": 0,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "stale history",
+      "n": 30,
+      "supported": 30,
+      "unsupported": 0,
+      "harmful": 0,
+      "missed": 0,
+      "no_verified_repair": 0,
+      "retain": 0,
+      "tied": 0,
+      "mean": {
+        "retain": 0.12743111014726086,
+        "selected": 0.04130228358952851,
+        "reset": 0.04130228358952851,
+        "refit": 0.13963833757572483,
+        "expand": 0.1405085866763369,
+        "request": 0.14073217257275386,
+        "request+expand": 0.14155353156388314,
+        "latest label": 1.9735527514983247
+      },
+      "actions": {
+        "retain": 0,
+        "reset": 30,
+        "refit": 0,
+        "expand": 0,
+        "request": 0,
+        "request+expand": 0,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "calibration shift",
+      "n": 30,
+      "supported": 30,
+      "unsupported": 0,
+      "harmful": 0,
+      "missed": 0,
+      "no_verified_repair": 0,
+      "retain": 0,
+      "tied": 30,
+      "mean": {
+        "retain": 3.2026497741970297,
+        "selected": 0.04290288428997554,
+        "reset": 3.257748586651181,
+        "refit": 0.04290288428997554,
+        "expand": 0.04301414989852899,
+        "request": 0.0429552119713523,
+        "request+expand": 0.043068052068295073,
+        "latest label": 1.4552437633927655
+      },
+      "actions": {
+        "retain": 0,
+        "reset": 0,
+        "refit": 30,
+        "expand": 0,
+        "request": 0,
+        "request+expand": 0,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "combined",
+      "n": 30,
+      "supported": 30,
+      "unsupported": 0,
+      "harmful": 0,
+      "missed": 0,
+      "no_verified_repair": 0,
+      "retain": 0,
+      "tied": 0,
+      "mean": {
+        "retain": 2.4364535621594756,
+        "selected": 0.04330273100764242,
+        "reset": 2.5112168052246218,
+        "refit": 2.455190913632353,
+        "expand": 1.2024156936753136,
+        "request": 1.3138128767557864,
+        "request+expand": 0.04330273100764242,
+        "latest label": 6.787522683023153
+      },
+      "actions": {
+        "retain": 0,
+        "reset": 0,
+        "refit": 0,
+        "expand": 0,
+        "request": 0,
+        "request+expand": 30,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "stable",
+      "n": 30,
+      "supported": 0,
+      "unsupported": 3,
+      "harmful": 2,
+      "missed": 1,
+      "no_verified_repair": 29,
+      "retain": 27,
+      "tied": 3,
+      "mean": {
+        "retain": 0.04544434798136943,
+        "selected": 0.045450168211454485,
+        "reset": 0.10914779665312793,
+        "refit": 0.045671468963290246,
+        "expand": 0.045746212400703354,
+        "request": 0.04576982103915215,
+        "request+expand": 0.045862202372295185,
+        "latest label": 2.327998867951632
+      },
+      "actions": {
+        "retain": 27,
+        "reset": 0,
+        "refit": 2,
+        "expand": 0,
+        "request": 1,
+        "request+expand": 0,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "second shift",
+      "n": 30,
+      "supported": 0,
+      "unsupported": 30,
+      "harmful": 30,
+      "missed": 0,
+      "no_verified_repair": 30,
+      "retain": 0,
+      "tied": 30,
+      "mean": {
+        "retain": 0.18447940319110806,
+        "selected": 4.35179695174862,
+        "reset": 0.259680982340999,
+        "refit": 4.35179695174862,
+        "expand": 4.350022923250124,
+        "request": 4.351558462405944,
+        "request+expand": 4.349843024286141,
+        "latest label": 3.6166209573188675
+      },
+      "actions": {
+        "retain": 0,
+        "reset": 0,
+        "refit": 30,
+        "expand": 0,
+        "request": 0,
+        "request+expand": 0,
+        "latest label": 0
+      }
+    },
+    {
+      "case": "All",
+      "n": 210,
+      "supported": 150,
+      "unsupported": 33,
+      "harmful": 32,
+      "missed": 1,
+      "no_verified_repair": 59,
+      "retain": 27,
+      "tied": 123,
+      "mean": {
+        "retain": 1.2121884815936699,
+        "selected": 0.658442192801075,
+        "reset": 1.2604331457176796,
+        "refit": 1.3652064119615552,
+        "expand": 1.0225772016783592,
+        "request": 1.0197443687265353,
+        "request+expand": 0.6726158345489526,
+        "latest label": 3.5202125866482605
+      },
+      "actions": {
+        "retain": 27,
+        "reset": 30,
+        "refit": 62,
+        "expand": 30,
+        "request": 31,
+        "request+expand": 30,
+        "latest label": 0
+      }
+    }
+  ],
+  "primary": [
+    {
+      "policy": "refit",
+      "gain": 0.7067642191604803,
+      "ci": [
+        0.6484641214938076,
+        0.764769598854195
+      ],
+      "wins": 135,
+      "loses": 13,
+      "ties": 62,
+      "p": 9.447870845132627e-27,
+      "holm": 2.834361253539788e-26
+    },
+    {
+      "policy": "expand",
+      "gain": 0.36413500887728445,
+      "ci": [
+        0.3214544858983135,
+        0.4066715157378663
+      ],
+      "wins": 142,
+      "loses": 38,
+      "ties": 30,
+      "p": 2.522314794956661e-15,
+      "holm": 2.522314794956661e-15
+    },
+    {
+      "policy": "reset",
+      "gain": 0.6019909529166046,
+      "ci": [
+        0.46079529608693587,
+        0.7478831086648259
+      ],
+      "wins": 150,
+      "loses": 30,
+      "ties": 30,
+      "p": 2.1538220250242422e-20,
+      "holm": 4.3076440500484844e-20
+    },
+    {
+      "policy": "latest label",
+      "gain": 2.8617703938471863,
+      "ci": [
+        2.709807978045686,
+        3.0101401148147637
+      ],
+      "wins": 181,
+      "loses": 29,
+      "ties": 0,
+      "p": 4.752221568238574e-28,
+      "holm": 1.9008886272954295e-27
+    }
+  ]
+}

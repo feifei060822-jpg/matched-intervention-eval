@@ -1,0 +1,9 @@
+# Retrospective comparison of selection rules
+
+This is a descriptive post hoc analysis of the saved stochastic trials, not a new confirmatory experiment. It compares the whole locked rule in Algorithm 1 with selecting the policy of minimum mean validation MSE over the identical eligible menu, including retention.
+
+- **Unit and pairing.** 210 independent synthetic trials (30 per each of seven fixed strata). Pair both rules by trial ID. Each trial has eight paired validation blocks and 12 held-out blocks; blocks are not independent replicates for the aggregate comparison.
+- **Inputs.** Archived `revision_20261130/results/blind/locked_choices.json`, `test_blocks.json`, and `summary.json`; no refits, data exclusions, or changes to trained policies. Verify the archive's validation receipt hash and reconstruct its decisions before comparing.
+- **Comparator.** Minimize mean validation MSE across all eligible alternatives plus retention. Break exact ties in favor of retention, then by the original eligible order. Neither the stratum nor held-out scores enter the choice.
+- **Verification.** Use the original numerical margin (2% of the trial's mean baseline validation loss), positive mean test gain, and positive differences on at least two thirds of matched test blocks for a verified repair. A choice is harmful if its mean held-out MSE is higher than retaining. Calculate paired gains as baseline minus chosen policy. Average blocks within trial, trials within stratum, then weight the seven strata equally. Report all seven strata, no p-value for this comparison. The four original Holm-corrected comparisons remain separate.
+- **Interpretation.** Check overlap of verified repairs and discordant harm outcomes rather than assuming similar aggregates imply equivalent selected policies. Conclusions concern these seven simulated strata, not the prevalence of faults in deployment.

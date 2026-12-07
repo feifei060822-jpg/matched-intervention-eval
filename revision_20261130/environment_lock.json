@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "torch": "2.6.0+cu124",
+    "pandas": "2.2.3",
+    "ncps": "1.0.1",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "threadpoolctl": "3.5.0",
+    "joblib": "1.4.2",
+    "Pillow": "12.1.1",
+    "river": "0.25.0"
+  },
+  "threads": "Route, state and readout: CPU torch and scoped numeric thread limit of one. Synthetic linear trial: NumPy/SciPy CPU with environment defaults."
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this verification package, please cite the exact archived snapshot."
+type: software
+title: "Matched-intervention evaluation: Code, protocols, and scored records"
+version: "1.0.0"
+authors:
+  - family-names: Long
+    given-names: Yifei
+  - family-names: Zhou
+    given-names: Tingxuan
+repository-code: "https://github.com/feifei060822-jpg/matched-intervention-eval"

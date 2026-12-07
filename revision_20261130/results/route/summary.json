@@ -1,0 +1,333 @@
+{
+  "summary": [
+    {
+      "phase": "history-identical",
+      "permission": "no flag",
+      "cuts": 14,
+      "chosen": {
+        "retain": 0,
+        "reset GRU": 1,
+        "refit GRU": 3,
+        "flag GRU": 0,
+        "pooled AR3": 9,
+        "flag AR3": 0,
+        "persistence": 1,
+        "pooled tree": 0,
+        "flag tree": 0
+      },
+      "supported": 10,
+      "unsupported": 4,
+      "harmful": 1,
+      "missed": 0,
+      "no_verified_repair": 2,
+      "loss": {
+        "selected": 164200.7763940568,
+        "retain": 295442.4943286622,
+        "reset GRU": 295466.3754563913,
+        "refit GRU": 290992.08452966233,
+        "pooled AR3": 161162.6107556213,
+        "persistence": 173380.88062119338,
+        "pooled tree": 230629.9621263844
+      },
+      "weekly": {
+        "20040517": {
+          "selected": 452417.9707393089,
+          "retain": 629698.0001174472,
+          "reset GRU": 629710.5058978368,
+          "refit GRU": 623774.8825956701,
+          "pooled AR3": 447424.0744691709,
+          "persistence": 464499.09914162307,
+          "pooled tree": 475041.5512990411
+        },
+        "20040614": {
+          "selected": 85757.85624260742,
+          "retain": 289117.34758561273,
+          "reset GRU": 289152.2383779704,
+          "refit GRU": 284319.4225487207,
+          "pooled AR3": 82887.7722033212,
+          "persistence": 94454.44757282114,
+          "pooled tree": 302354.1328972777
+        },
+        "20040712": {
+          "selected": 60559.06133260525,
+          "retain": 113941.55464932638,
+          "reset GRU": 113973.54478671371,
+          "refit GRU": 110774.56069589627,
+          "pooled AR3": 58491.6429593965,
+          "persistence": 68907.36517073045,
+          "pooled tree": 72434.67924724791
+        },
+        "20040809": {
+          "selected": 58068.217261705555,
+          "retain": 149013.07496226227,
+          "reset GRU": 149029.2127630443,
+          "refit GRU": 145099.47227836217,
+          "pooled AR3": 55846.953390596784,
+          "persistence": 65662.61059959895,
+          "pooled tree": 72689.48506197089
+        }
+      }
+    },
+    {
+      "phase": "history-identical",
+      "permission": "flag permitted",
+      "cuts": 14,
+      "chosen": {
+        "retain": 0,
+        "reset GRU": 0,
+        "refit GRU": 0,
+        "flag GRU": 4,
+        "pooled AR3": 1,
+        "flag AR3": 6,
+        "persistence": 1,
+        "pooled tree": 0,
+        "flag tree": 2
+      },
+      "supported": 10,
+      "unsupported": 4,
+      "harmful": 2,
+      "missed": 0,
+      "no_verified_repair": 1,
+      "loss": {
+        "selected": 153477.25234873977,
+        "retain": 295442.4943286622,
+        "reset GRU": 295466.3754563913,
+        "refit GRU": 290992.08452966233,
+        "flag GRU": 118316.12348604015,
+        "pooled AR3": 161162.6107556213,
+        "flag AR3": 148233.40669096142,
+        "persistence": 173380.88062119338,
+        "pooled tree": 230629.9621263844,
+        "flag tree": 228022.56970283634
+      },
+      "weekly": {
+        "20040517": {
+          "selected": 436086.204037686,
+          "retain": 629698.0001174472,
+          "reset GRU": 629710.5058978368,
+          "refit GRU": 623774.8825956701,
+          "flag GRU": 293626.98129025206,
+          "pooled AR3": 447424.0744691709,
+          "flag AR3": 424898.8170963708,
+          "persistence": 464499.09914162307,
+          "pooled tree": 475041.5512990411,
+          "flag tree": 435169.0592621602
+        },
+        "20040614": {
+          "selected": 77597.82321730515,
+          "retain": 289117.34758561273,
+          "reset GRU": 289152.2383779704,
+          "refit GRU": 284319.4225487207,
+          "flag GRU": 102419.24271571172,
+          "pooled AR3": 82887.7722033212,
+          "flag AR3": 75021.3852116969,
+          "persistence": 94454.44757282114,
+          "pooled tree": 302354.1328972777,
+          "flag tree": 329742.17916151887
+        },
+        "20040712": {
+          "selected": 50177.98337726065,
+          "retain": 113941.55464932638,
+          "reset GRU": 113973.54478671371,
+          "refit GRU": 110774.56069589627,
+          "flag GRU": 37463.344136700194,
+          "pooled AR3": 58491.6429593965,
+          "flag AR3": 45996.49976832739,
+          "persistence": 68907.36517073045,
+          "pooled tree": 72434.67924724791,
+          "flag tree": 80032.58307430861
+        },
+        "20040809": {
+          "selected": 50046.998762707255,
+          "retain": 149013.07496226227,
+          "reset GRU": 149029.2127630443,
+          "refit GRU": 145099.47227836217,
+          "flag GRU": 39754.925801496465,
+          "pooled AR3": 55846.953390596784,
+          "flag AR3": 47016.92468745059,
+          "persistence": 65662.61059959895,
+          "pooled tree": 72689.48506197089,
+          "flag tree": 67146.45731335762
+        }
+      }
+    },
+    {
+      "phase": "transition",
+      "permission": "no flag",
+      "cuts": 14,
+      "chosen": {
+        "retain": 2,
+        "reset GRU": 0,
+        "refit GRU": 1,
+        "flag GRU": 0,
+        "pooled AR3": 5,
+        "flag AR3": 0,
+        "persistence": 6,
+        "pooled tree": 0,
+        "flag tree": 0
+      },
+      "supported": 8,
+      "unsupported": 4,
+      "harmful": 2,
+      "missed": 0,
+      "no_verified_repair": 6,
+      "loss": {
+        "selected": 270857.4298172598,
+        "retain": 552596.4174813373,
+        "reset GRU": 552605.8830549985,
+        "refit GRU": 547932.8335342363,
+        "pooled AR3": 245733.17488641627,
+        "persistence": 295095.91814579064,
+        "pooled tree": 291613.4917480848
+      },
+      "weekly": {
+        "20040517": {
+          "selected": 1065606.100858157,
+          "retain": 1722641.004632005,
+          "reset GRU": 1722647.9898182028,
+          "refit GRU": 1715349.4498906997,
+          "pooled AR3": 964835.0014616733,
+          "persistence": 1163762.0661520842,
+          "pooled tree": 938305.5105147237
+        },
+        "20040614": {
+          "selected": 15588.80507846285,
+          "retain": 230560.60865004483,
+          "reset GRU": 230572.15057483138,
+          "refit GRU": 226235.8778785566,
+          "pooled AR3": 15395.619791462017,
+          "persistence": 15407.225112265482,
+          "pooled tree": 176034.06580008802
+        },
+        "20040712": {
+          "selected": 1006.9364189842833,
+          "retain": 115243.17991662554,
+          "reset GRU": 115256.06626117653,
+          "refit GRU": 112018.3403545602,
+          "pooled AR3": 1275.4532338373194,
+          "persistence": 430.02062153132033,
+          "pooled tree": 24131.152328949334
+        },
+        "20040809": {
+          "selected": 1227.8769134346903,
+          "retain": 141940.876726674,
+          "reset GRU": 141947.32556578278,
+          "refit GRU": 138127.66601312897,
+          "pooled AR3": 1426.6250586921658,
+          "persistence": 784.3606972812992,
+          "pooled tree": 27983.23834857837
+        }
+      }
+    },
+    {
+      "phase": "transition",
+      "permission": "flag permitted",
+      "cuts": 14,
+      "chosen": {
+        "retain": 2,
+        "reset GRU": 0,
+        "refit GRU": 1,
+        "flag GRU": 0,
+        "pooled AR3": 5,
+        "flag AR3": 0,
+        "persistence": 6,
+        "pooled tree": 0,
+        "flag tree": 0
+      },
+      "supported": 8,
+      "unsupported": 4,
+      "harmful": 2,
+      "missed": 0,
+      "no_verified_repair": 6,
+      "loss": {
+        "selected": 270857.4298172598,
+        "retain": 552596.4174813373,
+        "reset GRU": 552605.8830549985,
+        "refit GRU": 547932.8335342363,
+        "flag GRU": 343381.20738780923,
+        "pooled AR3": 245733.17488641627,
+        "flag AR3": 246949.20041947273,
+        "persistence": 295095.91814579064,
+        "pooled tree": 291613.4917480848,
+        "flag tree": 286677.89278488985
+      },
+      "weekly": {
+        "20040517": {
+          "selected": 1065606.100858157,
+          "retain": 1722641.004632005,
+          "reset GRU": 1722647.9898182028,
+          "refit GRU": 1715349.4498906997,
+          "flag GRU": 1229191.1635916901,
+          "pooled AR3": 964835.0014616733,
+          "flag AR3": 961058.3127781437,
+          "persistence": 1163762.0661520842,
+          "pooled tree": 938305.5105147237,
+          "flag tree": 904349.5813718623
+        },
+        "20040614": {
+          "selected": 15588.80507846285,
+          "retain": 230560.60865004483,
+          "reset GRU": 230572.15057483138,
+          "refit GRU": 226235.8778785566,
+          "flag GRU": 68025.28289584567,
+          "pooled AR3": 15395.619791462017,
+          "flag AR3": 19406.071611363095,
+          "persistence": 15407.225112265482,
+          "pooled tree": 176034.06580008802,
+          "flag tree": 189545.89027774482
+        },
+        "20040712": {
+          "selected": 1006.9364189842833,
+          "retain": 115243.17991662554,
+          "reset GRU": 115256.06626117653,
+          "refit GRU": 112018.3403545602,
+          "flag GRU": 38180.44091061004,
+          "pooled AR3": 1275.4532338373194,
+          "flag AR3": 2862.1123005420964,
+          "persistence": 430.02062153132033,
+          "pooled tree": 24131.152328949334,
+          "flag tree": 28947.524525999244
+        },
+        "20040809": {
+          "selected": 1227.8769134346903,
+          "retain": 141940.876726674,
+          "reset GRU": 141947.32556578278,
+          "refit GRU": 138127.66601312897,
+          "flag GRU": 38127.942153091186,
+          "pooled AR3": 1426.6250586921658,
+          "flag AR3": 4470.304987842234,
+          "persistence": 784.3606972812992,
+          "pooled tree": 27983.23834857837,
+          "flag tree": 23868.57496395271
+        }
+      }
+    }
+  ],
+  "receipt_sha256": "2fba1579d83dcbb2d00d174a52903b1940600c82e8e47a502910c6c71bbfddbd",
+  "excluded": [
+    {
+      "cut": [
+        "ATLAM5",
+        "ATLAng"
+      ],
+      "reason": "disconnected"
+    }
+  ],
+  "graph_sha256": "333d9723f8bc2195d66fe0bd20b76393148283056c76bd392a38549302ca8bb3",
+  "archive_sha256": "2f311130d77e40db88da1aa6db8055b6fce8d077bf4bae87398563e1b84e70ce",
+  "train": [
+    "20040402",
+    "20040409"
+  ],
+  "valid": [
+    "20040422",
+    "20040501"
+  ],
+  "test": [
+    "20040517",
+    "20040614",
+    "20040712",
+    "20040809"
+  ],
+  "units": "MSE divided by training intact monitored-load variance"
+}

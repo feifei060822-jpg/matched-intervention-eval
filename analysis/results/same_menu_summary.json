@@ -1,0 +1,235 @@
+{
+  "analysis": "post hoc, paired by trial",
+  "excluded_trials": 0,
+  "input_sha256": {
+    "locked_choices.json": "96caf9fa32112d3d1e89424a90e800ebf92802291fe5080478d566031d45c7f2",
+    "test_blocks.json": "a4753308954458acb5b2c2c7be760ab6008527ef85e2f04d6677a34fc9677b49",
+    "summary.json": "b4f4aaf7cbce2fc731c7e7327a404a400d86f253bbf24c0ff41196b54e4d6544"
+  },
+  "by_stratum": {
+    "missing field": {
+      "n": 30,
+      "different_choices": 15,
+      "locked": {
+        "mean_test_mse": 0.042157996142929505,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "request": 30
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 0.04220387707312753,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "request": 15,
+          "request+expand": 15
+        }
+      },
+      "verified_in_both": 30,
+      "harm_in_both": 0,
+      "mean_test_mse_minimum_minus_locked": 4.588093019802092e-05
+    },
+    "interaction": {
+      "n": 30,
+      "different_choices": 11,
+      "locked": {
+        "mean_test_mse": 0.042182334617374036,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "expand": 30
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 0.04223317452850205,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "expand": 19,
+          "request+expand": 11
+        }
+      },
+      "verified_in_both": 30,
+      "harm_in_both": 0,
+      "mean_test_mse_minimum_minus_locked": 5.0839911128015834e-05
+    },
+    "stale history": {
+      "n": 30,
+      "different_choices": 0,
+      "locked": {
+        "mean_test_mse": 0.04130228358952851,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "reset": 30
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 0.04130228358952851,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "reset": 30
+        }
+      },
+      "verified_in_both": 30,
+      "harm_in_both": 0,
+      "mean_test_mse_minimum_minus_locked": 0.0
+    },
+    "calibration shift": {
+      "n": 30,
+      "different_choices": 17,
+      "locked": {
+        "mean_test_mse": 0.04290288428997554,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "refit": 30
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 0.042936205165850706,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "expand": 4,
+          "refit": 13,
+          "request": 12,
+          "request+expand": 1
+        }
+      },
+      "verified_in_both": 30,
+      "harm_in_both": 0,
+      "mean_test_mse_minimum_minus_locked": 3.332087587516371e-05
+    },
+    "combined": {
+      "n": 30,
+      "different_choices": 0,
+      "locked": {
+        "mean_test_mse": 0.04330273100764241,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "request+expand": 30
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 0.04330273100764241,
+        "verified": 30,
+        "harmful": 0,
+        "retained": 0,
+        "selected_policies": {
+          "request+expand": 30
+        }
+      },
+      "verified_in_both": 30,
+      "harm_in_both": 0,
+      "mean_test_mse_minimum_minus_locked": 0.0
+    },
+    "stable": {
+      "n": 30,
+      "different_choices": 12,
+      "locked": {
+        "mean_test_mse": 0.045450168211454485,
+        "verified": 0,
+        "harmful": 2,
+        "retained": 27,
+        "selected_policies": {
+          "refit": 2,
+          "request": 1,
+          "retain": 27
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 0.04553160282372207,
+        "verified": 0,
+        "harmful": 9,
+        "retained": 15,
+        "selected_policies": {
+          "expand": 3,
+          "refit": 7,
+          "request": 2,
+          "request+expand": 3,
+          "retain": 15
+        }
+      },
+      "verified_in_both": 0,
+      "harm_in_both": 2,
+      "mean_test_mse_minimum_minus_locked": 8.143461226758619e-05
+    },
+    "second shift": {
+      "n": 30,
+      "different_choices": 16,
+      "locked": {
+        "mean_test_mse": 4.3517969517486215,
+        "verified": 0,
+        "harmful": 30,
+        "retained": 0,
+        "selected_policies": {
+          "refit": 30
+        }
+      },
+      "minimum": {
+        "mean_test_mse": 4.350656786165243,
+        "verified": 0,
+        "harmful": 30,
+        "retained": 0,
+        "selected_policies": {
+          "expand": 7,
+          "refit": 14,
+          "request": 8,
+          "request+expand": 1
+        }
+      },
+      "verified_in_both": 0,
+      "harm_in_both": 30,
+      "mean_test_mse_minimum_minus_locked": -0.0011401655833783498
+    }
+  },
+  "all": {
+    "n": 210,
+    "different_choices": 71,
+    "locked": {
+      "mean_test_mse": 0.6584421928010751,
+      "verified": 150,
+      "harmful": 32,
+      "retained": 27,
+      "selected_policies": {
+        "expand": 30,
+        "refit": 62,
+        "request": 31,
+        "request+expand": 30,
+        "reset": 30,
+        "retain": 27
+      }
+    },
+    "minimum": {
+      "mean_test_mse": 0.6583095229076594,
+      "verified": 150,
+      "harmful": 39,
+      "retained": 15,
+      "selected_policies": {
+        "expand": 33,
+        "refit": 34,
+        "request": 37,
+        "request+expand": 61,
+        "reset": 30,
+        "retain": 15
+      }
+    },
+    "verified_in_both": 150,
+    "harm_in_both": 32,
+    "mean_test_mse_minimum_minus_locked": -0.00013266989341565187
+  }
+}

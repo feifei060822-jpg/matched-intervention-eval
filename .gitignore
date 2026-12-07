@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+**/checkpoints/
+**/inputs/
+/data/
+/local-rerun*/
