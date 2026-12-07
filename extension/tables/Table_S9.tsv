@@ -1,0 +1,32 @@
+Dataset	Model	Policy	Macro-F1
+Electricity	GRU	Lagged	0.623
+Electricity	CfC	Lagged	0.598
+Electricity	LSTM	Lagged	0.621
+Electricity	MLP	Lagged	0.587
+Electricity	LTC	Lagged	0.626
+Electricity	Window MLP	Lagged	0.610
+Electricity	Logistic	Lagged	0.610
+Electricity	Previous label	Released label, delay 1	0.855
+Electricity	Label table	Delay 1	0.855
+Electricity	Label table	Delay 5	0.647
+Gas	GRU	Stored	0.289
+Gas	GRU	Batch shuffle	0.186
+Gas	GRU	Run shuffle	0.288
+Gas	CfC	Stored	0.294
+Gas	CfC	Batch shuffle	0.224
+Gas	CfC	Run shuffle	0.294
+Gas	LSTM	Stored	0.232
+Gas	LSTM	Batch shuffle	0.143
+Gas	LSTM	Run shuffle	0.229
+Gas	MLP	Stored	0.370
+Gas	MLP	Batch shuffle	0.370
+Gas	MLP	Run shuffle	0.370
+Gas	LTC	Stored	0.241
+Gas	LTC	Batch shuffle	0.226
+Gas	LTC	Run shuffle	0.243
+Gas	Logistic	Stored	0.279
+Gas	Logistic	Batch shuffle	0.279
+Gas	Logistic	Run shuffle	0.279
+Gas	Previous label	Stored	0.694
+Gas	Previous label	Batch shuffle	0.175
+Gas	Previous label	Run shuffle	0.694

@@ -1,0 +1,9 @@
+Phase / permission	Fixed comparator	Locked MSE	Fixed MSE	Median ratio	Geom. ratio
+First 2 / no flag	Pooled AR3	0.09548	0.09530	1.000	0.998
+First 2 / flag	Pooled AR3	0.07149	0.09530	0.859	0.696
+First 2 / flag	Flag GRU	0.07149	0.09328	0.910	0.626
+First 2 / flag	Flag AR3	0.07149	0.08297	1.000	0.964
+Next 30 / no flag	Pooled AR3	0.08208	0.07956	1.000	1.027
+Next 30 / flag	Pooled AR3	0.08208	0.07956	1.000	1.027
+Next 30 / flag	Flag GRU	0.08208	0.13448	0.579	0.336
+Next 30 / flag	Flag AR3	0.08208	0.08126	0.932	0.782

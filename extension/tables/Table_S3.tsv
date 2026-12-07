@@ -1,0 +1,11 @@
+Policy	First two: no flag	First two: flag	Next 30: no flag	Next 30: flag
+Retain	2.954e+05	2.954e+05	5.526e+05	5.526e+05
+Selected	1.642e+05	1.535e+05	2.709e+05	2.709e+05
+Reset GRU	2.955e+05	2.955e+05	5.526e+05	5.526e+05
+Refit GRU	2.910e+05	2.910e+05	5.479e+05	5.479e+05
+Flag GRU	—	1.183e+05	—	3.434e+05
+Pooled AR3	1.612e+05	1.612e+05	2.457e+05	2.457e+05
+Flag AR3	—	1.482e+05	—	2.469e+05
+Persistence	1.734e+05	1.734e+05	2.951e+05	2.951e+05
+Pooled tree	2.306e+05	2.306e+05	2.916e+05	2.916e+05
+Flag tree	—	2.280e+05	—	2.867e+05

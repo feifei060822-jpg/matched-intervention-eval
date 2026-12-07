@@ -1,0 +1,400 @@
+{
+ "policies": [
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "Selected",
+   "nmse": 164200.7763940568,
+   "physical": 0.09548053481597915,
+   "median": 0.8179795819286187,
+   "geo": 0.739316250408688
+  },
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "retain",
+   "nmse": 295442.4943286621,
+   "physical": 0.10774539304758365,
+   "median": 1.0,
+   "geo": 1.0
+  },
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "reset GRU",
+   "nmse": 295466.3754563913,
+   "physical": 0.1217190656678804,
+   "median": 1.000064092730061,
+   "geo": 1.331725381039998
+  },
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "refit GRU",
+   "nmse": 290992.0845296623,
+   "physical": 0.1041033474152238,
+   "median": 0.9852980098615876,
+   "geo": 0.9947693823476589
+  },
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "pooled AR3",
+   "nmse": 161162.6107556213,
+   "physical": 0.09529555146307907,
+   "median": 0.8329112294006161,
+   "geo": 0.7406366977305358
+  },
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "persistence",
+   "nmse": 173380.8806211934,
+   "physical": 0.10448676514202049,
+   "median": 0.9790678509447086,
+   "geo": 0.8630440606484356
+  },
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "policy": "pooled tree",
+   "nmse": 230629.9621263844,
+   "physical": 0.10963591780895063,
+   "median": 0.8855681477415767,
+   "geo": 1.066076680842026
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "Selected",
+   "nmse": 153477.2523487398,
+   "physical": 0.07148808909613501,
+   "median": 0.5632391607228537,
+   "geo": 0.5156493363562319
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "retain",
+   "nmse": 295442.4943286621,
+   "physical": 0.10774539304758365,
+   "median": 1.0,
+   "geo": 1.0
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "reset GRU",
+   "nmse": 295466.3754563913,
+   "physical": 0.1217190656678804,
+   "median": 1.000064092730061,
+   "geo": 1.331725381039998
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "refit GRU",
+   "nmse": 290992.0845296623,
+   "physical": 0.1041033474152238,
+   "median": 0.9852980098615876,
+   "geo": 0.9947693823476589
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "flag GRU",
+   "nmse": 118316.12348604012,
+   "physical": 0.09327603113502549,
+   "median": 0.7616747544198907,
+   "geo": 0.8232929749513045
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "pooled AR3",
+   "nmse": 161162.6107556213,
+   "physical": 0.09529555146307907,
+   "median": 0.8329112294006161,
+   "geo": 0.7406366977305358
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "flag AR3",
+   "nmse": 148233.40669096145,
+   "physical": 0.08297102234532652,
+   "median": 0.5522622929531429,
+   "geo": 0.535115800353803
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "persistence",
+   "nmse": 173380.8806211934,
+   "physical": 0.10448676514202049,
+   "median": 0.9790678509447086,
+   "geo": 0.8630440606484356
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "pooled tree",
+   "nmse": 230629.9621263844,
+   "physical": 0.10963591780895063,
+   "median": 0.8855681477415767,
+   "geo": 1.066076680842026
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "policy": "flag tree",
+   "nmse": 228022.5697028363,
+   "physical": 0.10142433244726597,
+   "median": 0.8335281919669597,
+   "geo": 0.937760831699255
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "Selected",
+   "nmse": 270857.42981725984,
+   "physical": 0.08208177601993726,
+   "median": 0.6976461811168154,
+   "geo": 0.5638602297336306
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "retain",
+   "nmse": 552596.4174813374,
+   "physical": 0.11303045629354402,
+   "median": 1.0,
+   "geo": 1.0
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "reset GRU",
+   "nmse": 552605.8830549985,
+   "physical": 0.18189293008817906,
+   "median": 1.9072127446876603,
+   "geo": 2.0710111742208386
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "refit GRU",
+   "nmse": 547932.8335342362,
+   "physical": 0.10086235734210973,
+   "median": 0.7981344603316671,
+   "geo": 0.663070572210677
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "pooled AR3",
+   "nmse": 245733.17488641624,
+   "physical": 0.07956228681390856,
+   "median": 0.6935774352048869,
+   "geo": 0.5492054494135563
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "persistence",
+   "nmse": 295095.91814579064,
+   "physical": 0.0955291434517684,
+   "median": 0.6317285594376463,
+   "geo": 0.5236010245610546
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "policy": "pooled tree",
+   "nmse": 291613.4917480849,
+   "physical": 0.08157231634282337,
+   "median": 0.7929219612003677,
+   "geo": 0.818269329751267
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "Selected",
+   "nmse": 270857.42981725984,
+   "physical": 0.08208177601993726,
+   "median": 0.6976461811168154,
+   "geo": 0.5638602297336306
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "retain",
+   "nmse": 552596.4174813374,
+   "physical": 0.11303045629354402,
+   "median": 1.0,
+   "geo": 1.0
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "reset GRU",
+   "nmse": 552605.8830549985,
+   "physical": 0.18189293008817906,
+   "median": 1.9072127446876603,
+   "geo": 2.0710111742208386
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "refit GRU",
+   "nmse": 547932.8335342362,
+   "physical": 0.10086235734210973,
+   "median": 0.7981344603316671,
+   "geo": 0.663070572210677
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "flag GRU",
+   "nmse": 343381.20738780923,
+   "physical": 0.1344781292328451,
+   "median": 1.1010678324897936,
+   "geo": 1.6794765636854658
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "pooled AR3",
+   "nmse": 245733.17488641624,
+   "physical": 0.07956228681390856,
+   "median": 0.6935774352048869,
+   "geo": 0.5492054494135563
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "flag AR3",
+   "nmse": 246949.20041947273,
+   "physical": 0.08126246882445064,
+   "median": 0.8169329413762669,
+   "geo": 0.720827036272448
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "persistence",
+   "nmse": 295095.91814579064,
+   "physical": 0.0955291434517684,
+   "median": 0.6317285594376463,
+   "geo": 0.5236010245610546
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "pooled tree",
+   "nmse": 291613.4917480849,
+   "physical": 0.08157231634282337,
+   "median": 0.7929219612003677,
+   "geo": 0.818269329751267
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "policy": "flag tree",
+   "nmse": 286677.89278488985,
+   "physical": 0.1428491772986292,
+   "median": 1.535494945425853,
+   "geo": 1.7094505385989711
+  }
+ ],
+ "pairs": [
+  {
+   "phase": "history-identical",
+   "access": "no flag",
+   "versus": "pooled AR3",
+   "selected_raw": 0.09548053481597915,
+   "fixed_raw": 0.09529555146307907,
+   "median": 1.0,
+   "geo": 0.9982171456992424,
+   "wins": 2,
+   "ties": 9
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "versus": "pooled AR3",
+   "selected_raw": 0.07148808909613501,
+   "fixed_raw": 0.09529555146307907,
+   "median": 0.858991070166052,
+   "geo": 0.696224394411306,
+   "wins": 11,
+   "ties": 1
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "versus": "flag GRU",
+   "selected_raw": 0.07148808909613501,
+   "fixed_raw": 0.09327603113502549,
+   "median": 0.9097337598184237,
+   "geo": 0.6263254419081264,
+   "wins": 8,
+   "ties": 4
+  },
+  {
+   "phase": "history-identical",
+   "access": "flag permitted",
+   "versus": "flag AR3",
+   "selected_raw": 0.07148808909613501,
+   "fixed_raw": 0.08297102234532652,
+   "median": 1.0,
+   "geo": 0.9636219599856695,
+   "wins": 4,
+   "ties": 6
+  },
+  {
+   "phase": "transition",
+   "access": "no flag",
+   "versus": "pooled AR3",
+   "selected_raw": 0.08208177601993726,
+   "fixed_raw": 0.07956228681390856,
+   "median": 1.0,
+   "geo": 1.0266836032594409,
+   "wins": 5,
+   "ties": 5
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "versus": "pooled AR3",
+   "selected_raw": 0.08208177601993726,
+   "fixed_raw": 0.07956228681390856,
+   "median": 1.0,
+   "geo": 1.0266836032594409,
+   "wins": 5,
+   "ties": 5
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "versus": "flag GRU",
+   "selected_raw": 0.08208177601993726,
+   "fixed_raw": 0.1344781292328451,
+   "median": 0.5794054343965036,
+   "geo": 0.3357356940404622,
+   "wins": 12,
+   "ties": 0
+  },
+  {
+   "phase": "transition",
+   "access": "flag permitted",
+   "versus": "flag AR3",
+   "selected_raw": 0.08208177601993726,
+   "fixed_raw": 0.08126246882445064,
+   "median": 0.9324952898203696,
+   "geo": 0.7822406782207745,
+   "wins": 11,
+   "ties": 0
+  }
+ ]
+}

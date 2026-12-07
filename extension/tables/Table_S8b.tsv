@@ -1,0 +1,10 @@
+Parameter	Level	Decay	Cubic
+Forgetting	0.9	1.188	1.177
+Forgetting	0.97	1.403	1.402
+Forgetting	0.995	1.803	1.750
+Prior weight	0.1	1.1884436	1.1766475
+Prior weight	1	1.1884485	1.1766519
+Prior weight	10	1.1884972	1.1766964
+Slope cap	1	1.188	1.187
+Slope cap	1.5	1.206	1.177
+Slope cap	3	1.210	1.179

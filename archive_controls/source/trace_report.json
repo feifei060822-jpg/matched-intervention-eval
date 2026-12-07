@@ -1,0 +1,10 @@
+{
+  "configuration_sha256": "DAE5ECB5494BDC7C87A1CC6224D6BE85BD61E5203A0BA1994508B3904D46560E",
+  "final_train_loss": 0.06570228934288025,
+  "illustrative_only": true,
+  "post_nmse_carry": 4.2039008140563965,
+  "post_nmse_reset": 1.9499238729476929,
+  "trace_sha256": "DB382971C7C59D53FD79816F17B0B9A95E320825D4EB63EAD4186E136BA1D861",
+  "training_seed": 101,
+  "trajectory_seed": 900031000
+}

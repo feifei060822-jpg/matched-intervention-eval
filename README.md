@@ -1,44 +1,42 @@
-# Matched-intervention evaluation
+# Matched-intervention evaluation · v2.0.0
 
-Code, protocols, and scored records for evaluating interventions on sequential predictors under a declared prediction clock and information permissions. The procedure compares candidates on matched validation blocks, freezes a choice, and verifies it on held-out blocks. It is an evaluation protocol, not a new recurrent architecture or a general-purpose fault classifier.
+Yifei Long and Tingxuan Zhou. Reproduction materials for *Matched intervention evaluation for recurrent predictors under distribution shift*. This tag is self-contained for **verification of reported contrasts**: it does not require fetching an older tag, model weights, a manuscript supplement or a second repository. The publisher's Supplementary File S2 is a portable copy of the same files. It contains neither a manuscript nor third-party raw data. Cite the Git version and [citation metadata](CITATION.cff).
 
-Release series: **v1.0.0**. Authors: **Yifei Long and Tingxuan Zhou**. See [citation metadata](CITATION.cff) and [licensing](LICENSING.md).
+## Verify before regenerating
 
-## Verify the recorded results
+Run from the root with Python 3.10+ and no third-party packages:
 
-Run from the bundle root with Python 3.10 or newer. This check uses only the standard library, writes no score files, and does not need network access, a GPU, raw third-party datasets, or weights.
+~~~sh
+python -B verify_v2.py
+~~~
 
-```sh
-python -B verify_release.py
-```
+This checks both file manifests and reconstructs the original score comparisons, including blind selection, 720 priority orders, the Abilene units, timestamp and access controls, all ETT choices, both abstentions, residual-target results, historical runtimes and the single LTC trace. To run tests separately use `python -B verify_release.py` (core) or `python -B verify_s2.py` (block comparisons). Some training workflows require separately obtained data or locally retained checkpoints: score reconstruction is not the same as end-to-end retraining. Do not regenerate results inside the sealed tree before checking its hashes.
 
-It checks file hashes, reconstructs the paired same-candidate-set comparison, replays the recorded routing decisions, and recomputes the reported state and readout aggregates from the scoring ledgers. It does not refit networks or reconstruct the raw predictions. The full experimental protocol was frozen locally before the four core experiments; this does not constitute a public preregistration. The same-candidate-set comparison was added retrospectively and is not confirmatory.
+| Evidence | Files |
+|---|---|
+| Blind trials, Table 1, Fig. 2, threshold and ordering sensitivity | `revision_20261130/results/blind/`; `extension/recompute.py`, `extension/measurements/`, `plot_source/run_figure2.py` |
+| Matched route choices and losses at both clocks; Fig. 4 | `revision_20261130/results/route/`; `extension/measurements/routing.json` |
+| State policies, partially reliable cue, 500/1,000-step estimates; Fig. 5, Fig. S1 | `revision_20261127/results/summaries/`; `revision_20261130/results/state/`; `extension/measurements/checkpoint_sensitivity.json` |
+| Delayed readout; Fig. 6, Electricity and Gas | `revision_20261130/results/readout/`; `extension/electricity/`; `revision_20261127/results/summaries/` |
+| ETTh level, seven-policy comparison and the locked choices | `extension/run_ett.py`; `extension/measurements/ett/` |
+| ETTh residual training and the two abstentions (S11a,b) | `extension_delta/protocol.md`, `extension_delta/run_delta.py`, `extension_delta/scores/` |
+| Gap ablation, real-stream training time and illustrative LTC trajectory (Fig. S2, S12) | `archive_controls/source/`, `archive_controls/plot_controls.py`; source member hashes in `archive_controls/source/provenance.json` |
+| Word table contents without the manuscript | `extension/tables/Table_*.tsv` |
 
-| Evidence | Code / protocol | Scored inputs |
-| --- | --- | --- |
-| Blind trial suite and same-menu comparator (Tables 1A–B) | [`run_blind.py`](revision_20261130/run_blind.py), [`compare_same_menu.py`](analysis/compare_same_menu.py), [retrospective plan](analysis/analysis_plan.md) | [`results/blind`](revision_20261130/results/blind), [trial-level comparison](analysis/results/same_menu_trials.csv) |
-| Measured-demand replay with simulated routing (Fig. 4) | [`run_route.py`](revision_20261130/run_route.py), [`make_abilene_graph.py`](make_abilene_graph.py) | [`results/route`](revision_20261130/results/route), including fit seeds, chronological weeks, validation and held-out day losses |
-| State initialization and target-flip controls (Fig. 5, Tables S4–S6) | [`run_state.py`](revision_20261130/run_state.py), [`run_controlled.py`](revision_20261127/run_controlled.py) | [`results/state`](revision_20261130/results/state), plus [paired post-shift trajectory NMSE](records/legacy_state) for the four earlier architectures |
-| Delayed-label scalar readout comparisons (Fig. 6, Table S8) | [`run_readout.py`](revision_20261130/run_readout.py), [frozen-backbone protocol](protocol/online_feedback_control_v001.md) | [`results/readout`](revision_20261130/results/readout), including the validation grid and score arrays per fit and trajectory |
-| Earlier control experiments | [`revision_20261127`](revision_20261127) | [Reported aggregate scores](revision_20261127/results/summaries); original stream observations and row-level predictions are not included |
+Figures 1 and 3 are explanatory schematics, not measured data. Figures 2, 4–6 and S2 can be redrawn from scores with the source above. `CORE_README.md` describes the earlier fixtures, stream acquisition and the input dependencies of the original protocols. `extension/environment.json` records the environment used for ETT, including CPU/thread settings. The controlled trace/clock experiments and the historical real-stream training-time experiment have distinct budgets and hardware. The four historical clock contrasts use ten training seeds per system; the single LTC trajectory is illustrative, not a replicate.
 
-Read the [matched-intervention protocol](revision_20261130/protocol.md) for the validation threshold, temporal/resource permissions, split construction, resampling levels, and the distinction between applying an intervention and identifying a unique cause. The validation receipts and core result JSON files are byte-exact. The older state records are a projection that retains the paired fit seed, trajectory, shift, policy, and post-shift NMSE. Git line-ending conversion is disabled to preserve file hashes.
+## Optional regeneration (use a working copy)
 
-The comparison script can also regenerate the CSV and summary into a new directory:
+Figs. 2, 4–6 and S2: run `python plot_source/run_figure2.py`, `python extension/plot_results.py`, and `python archive_controls/plot_controls.py`, respectively. `python extension/recompute.py` regenerates the retrospective comparison ledgers. For checkpoint replay see the inputs of `extension/check_mechanisms.py`: for example, reported checkpoint means can be checked from per-path losses even without a checkpoint.
 
-```sh
-python analysis/compare_same_menu.py --source revision_20261130/results/blind --out local-rerun-same-menu
-```
+For ETT obtain **ETTh1.csv** and **ETTh2.csv** from the [ETDataset authors at the fixed source commit](https://github.com/zhouhaoyi/ETDataset/tree/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small). The runner checks SHA-256 against both original inputs. In a disposable copy, put the CSVs next to `extension/run_ett.py` and run it to recreate the level-model scores; or use the provided level-score receipts to compare the residual runs. From the repository root, with the upstream files in `DATA`:
 
-## Rerun experiments in a disposable copy
+~~~sh
+python extension_delta/run_delta.py --direct-script extension/run_ett.py --raw-dir DATA --direct-scores extension/measurements/ett --out local-rerun/residual-scores --checkpoints local-rerun/checkpoints
+~~~
 
-Use a separate copy of this tree because the runners write into their respective `results` directories. Keep the relative paths between the experiment revisions and `src`. The [recorded environment](revision_20261130/environment_lock.json) lists the original CPython and package versions and CPU thread settings; installed dependencies are not part of this release. Source-regenerated results can depend on numerical-library versions or platform. The saved score verification above is independent of those packages.
+Local checkpoints, not distributed, are written for the fit-then-score workflow. In both scripts only training-prefix data fit the scaler. Each residual fit selects among 200/400/800 updates on tuning data and saves the validation receipt before scoring the last 17 weeks. The new study was designed after observing the earlier level results; it does not change the seven-policy menu. Training seeds on the same record are not independent sites. Historical exact forecasts can require a fresh fit; cross-device byte-for-byte identity is not asserted.
 
-- **Synthetic trials and GRU initialization:** start with `python revision_20261130/run_blind.py` or `python revision_20261130/run_state.py --system decay` (also `--system cubic`). The fresh state runs can train from generated data without pretrained weights. `--score-only` needs the matching locally retained checkpoints.
-- **Abilene:** obtain the [SNDlib Abilene five-minute traffic matrices](https://sndlib.put.poznan.pl/dynamic/) and the [source topology text](https://www.cs.utexas.edu/~yzhang/research/AbileneTM/topo-2003-04-10.txt) separately. Match the archive filename and digest in [`results/route/summary.json`](revision_20261130/results/route/summary.json) and `run_traffic_trace.py`. Run `python make_abilene_graph.py PATH_TO_TOPOLOGY`, then `python revision_20261130/run_route.py --archive PATH_TO_ARCHIVE`. This is a replay of measured demand with simulated physical cuts, not an operational outage record.
-- **Delayed readout:** `python revision_20261130/run_readout.py` expects the original frozen GRU checkpoints under `results/online_feedback_control_v001/test/checkpoints`, verified by the saved training ledger and receipt hashes. The original training source is provided separately under `src/online_feedback_control.py`. This package does **not** contain the archived weights and does not promise a byte-identical checkpoint reconstruction across software stacks. The scored readout results can be checked without any weights.
-- **Figures:** `python revision_20261130/plot_figures.py` regenerates the statistical plots from the archived scores. Explanatory diagrams and the manuscript are not distributed here.
+## Attribution and boundaries
 
-## Scope and citation
-
-The repository is intended to make the reported comparisons checkable without distributing the article, third-party data, model checkpoints, or submission materials. The scored inputs are not substitutes for the originating datasets. Cite the exact release or a full Git commit permalink rather than a moving branch. This is not the October 2026 deposit and does not reuse its DOI.
+Original software is [MIT](LICENSE). Original results and explanatory materials are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [LICENSING.md](LICENSING.md). The historical time-warp, LTC and runtime score sources were created by **Yifei Long** and are attributed separately in their provenance. External data, topology, packages and weights are not relicensed or redistributed. No v2 Zenodo DOI is claimed.

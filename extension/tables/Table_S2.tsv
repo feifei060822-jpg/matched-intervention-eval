@@ -1,0 +1,15 @@
+ID	Cut link	Monitored link	First two: action	Ratio	Next 30: action	Ratio
+01	ATLA–HSTN	IPLS→KSCY	flag GRU −	1.08	retain ○	1.00
+02	ATLA–IPLS	ATLA→WASH	flag AR3 +	0.79	retain ○	1.00
+03	ATLA–WASH	NYCM→CHIN	flag tree ○	0.79	refit GRU +	0.37
+04	CHIN–IPLS	WASH→ATLA	flag GRU +	0.30	pooled AR3 +	0.74
+05	CHIN–NYCM	ATLA→WASH	flag GRU −	1.06	persistence +	0.35
+06	DNVR–KSCY	HSTN→LOSA	flag AR3 +	0.51	pooled AR3 +	0.38
+07	DNVR–SNVA	HSTN→LOSA	persistence +	0.53	persistence +	0.65
+08	DNVR–STTL	STTL→SNVA	flag tree +	0.32	pooled AR3 +	0.84
+09	HSTN–KSCY	ATLA→HSTN	flag AR3 ○	0.80	persistence ○	0.61
+10	HSTN–LOSA	DNVR→KSCY	pooled AR3 +	0.18	persistence +	0.19
+11	IPLS–KSCY	ATLA→HSTN	flag AR3 +	0.57	pooled AR3 ○	0.87
+12	LOSA–SNVA	KSCY→HSTN	flag AR3 +	0.71	persistence −	1.35
+13	NYCM–WASH	IPLS→ATLA	flag GRU +	0.16	pooled AR3 +	0.11
+14	SNVA–STTL	STTL→DNVR	flag AR3 +	0.55	persistence −	1.12

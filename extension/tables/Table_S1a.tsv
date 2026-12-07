@@ -1,0 +1,9 @@
+Stratum	Retain	Supported	Unconfirmed	Harmful	Missed	No repair	Near ties
+Missing field	0	30	0	0	0	0	30
+Interaction	0	30	0	0	0	0	30
+Stale history	0	30	0	0	0	0	0
+Calibration shift	0	30	0	0	0	0	30
+Combined	0	30	0	0	0	0	0
+Stable	27	0	3	2	1	29	3
+Second shift	0	0	30	30	0	30	30
+All	27	150	33	32	1	59	123

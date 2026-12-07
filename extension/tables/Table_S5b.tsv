@@ -1,0 +1,27 @@
+Training	Policy	Stationary	Time warp	Observation	Dynamics	Target flip
+Ordinary	Carry	0.002	0.098	0.125	0.013	4.476
+Ordinary	Reset	0.710	0.696	0.715	0.299	1.685
+Ordinary	Zero	1.123	1.132	1.123	0.478	1.123
+Ordinary	Window2	0.376	0.343	0.403	0.150	2.373
+Ordinary	Window4	0.078	0.099	0.162	0.026	3.548
+Ordinary	Window8	0.004	0.095	0.128	0.010	4.362
+Ordinary	Window16	0.002	0.098	0.126	0.013	4.475
+Ordinary	Window32	0.002	0.098	0.125	0.013	4.476
+Ordinary	P8 phase 0	0.178	0.213	0.254	0.073	3.402
+Ordinary	P8 phase 2	0.177	0.209	0.255	0.073	3.413
+Ordinary	P8 phase 4	0.167	0.196	0.249	0.069	3.449
+Ordinary	P8 phase 6	0.179	0.213	0.260	0.076	3.397
+Ordinary	Mixture gate	0.349	0.122	0.326	0.113	2.384
+Random reset	Carry	0.001	0.031	0.193	0.002	4.488
+Random reset	Reset	0.031	0.036	0.172	0.009	3.801
+Random reset	Zero	1.123	1.132	1.123	0.478	1.123
+Random reset	Window2	0.005	0.043	0.209	0.008	4.754
+Random reset	Window4	0.002	0.031	0.190	0.002	4.417
+Random reset	Window8	0.001	0.031	0.193	0.002	4.484
+Random reset	Window16	0.001	0.031	0.193	0.002	4.488
+Random reset	Window32	0.001	0.031	0.193	0.002	4.488
+Random reset	P8 phase 0	0.006	0.033	0.193	0.004	4.425
+Random reset	P8 phase 2	0.006	0.033	0.192	0.004	4.424
+Random reset	P8 phase 4	0.005	0.033	0.192	0.004	4.430
+Random reset	P8 phase 6	0.005	0.033	0.193	0.004	4.425
+Random reset	Mixture gate	0.029	0.036	0.171	0.008	3.824

@@ -1,0 +1,7 @@
+Validation rule	Verified / 210	Test MSE	Stable harm / 30	Second-shift harm / 30
+Full rule	150	0.6584	2	30
+Minimum MSE	150	0.6583	9	30
+Minimum + 2% gain	150	0.6583	2	30
+Minimum + block wins	150	0.6583	3	30
+Minimum + sign flip	150	0.6583	0	30
+Minimum + Holm	142	0.6601	0	30

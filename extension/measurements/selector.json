@@ -1,0 +1,199 @@
+{
+ "rules": {
+  "Full": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.658442192801075,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "Min MSE": {
+   "verified": 150,
+   "harm": 39,
+   "mse": 0.6583095229076595,
+   "stable": 9,
+   "second": 30,
+   "retained": 15
+  },
+  "Min + gain": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.658297889391621,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "Min + wins": {
+   "verified": 150,
+   "harm": 33,
+   "mse": 0.6583027702551326,
+   "stable": 3,
+   "second": 30,
+   "retained": 25
+  },
+  "Min + sign flip": {
+   "verified": 150,
+   "harm": 30,
+   "mse": 0.6582970579301805,
+   "stable": 0,
+   "second": 30,
+   "retained": 30
+  },
+  "Min + Holm": {
+   "verified": 142,
+   "harm": 30,
+   "mse": 0.660149671143383,
+   "stable": 0,
+   "second": 30,
+   "retained": 38
+  },
+  "Gates, no tie margin": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.658297889391621,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "Reverse order": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.6582368028448449,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "grid 0.00 0.5000": {
+   "verified": 150,
+   "harm": 38,
+   "mse": 0.6584511912433998,
+   "stable": 8,
+   "second": 30,
+   "retained": 15
+  },
+  "grid 0.00 0.6667": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.6584447988404208,
+   "stable": 2,
+   "second": 30,
+   "retained": 25
+  },
+  "grid 0.00 0.7500": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.6584447988404208,
+   "stable": 2,
+   "second": 30,
+   "retained": 25
+  },
+  "grid 0.01 0.5000": {
+   "verified": 150,
+   "harm": 34,
+   "mse": 0.6584489928338789,
+   "stable": 4,
+   "second": 30,
+   "retained": 23
+  },
+  "grid 0.01 0.6667": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.6584459368652203,
+   "stable": 2,
+   "second": 30,
+   "retained": 25
+  },
+  "grid 0.01 0.7500": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.6584459368652203,
+   "stable": 2,
+   "second": 30,
+   "retained": 25
+  },
+  "grid 0.02 0.5000": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.658442192801075,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "grid 0.02 0.6667": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.658442192801075,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "grid 0.02 0.7500": {
+   "verified": 150,
+   "harm": 32,
+   "mse": 0.658442192801075,
+   "stable": 2,
+   "second": 30,
+   "retained": 27
+  },
+  "grid 0.05 0.5000": {
+   "verified": 150,
+   "harm": 30,
+   "mse": 0.6584413613396344,
+   "stable": 0,
+   "second": 30,
+   "retained": 30
+  },
+  "grid 0.05 0.6667": {
+   "verified": 150,
+   "harm": 30,
+   "mse": 0.6584413613396344,
+   "stable": 0,
+   "second": 30,
+   "retained": 30
+  },
+  "grid 0.05 0.7500": {
+   "verified": 150,
+   "harm": 30,
+   "mse": 0.6584413613396344,
+   "stable": 0,
+   "second": 30,
+   "retained": 30
+  }
+ },
+ "order_ranges": {
+  "different": [
+   0.0,
+   76.5,
+   123.0
+  ],
+  "verified": [
+   150.0,
+   150.0,
+   150.0
+  ],
+  "harm": [
+   32.0,
+   32.0,
+   32.0
+  ],
+  "stable": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "second": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "mse": [
+   0.6582056355318466,
+   0.658326461716374,
+   0.6584909004291206
+  ]
+ },
+ "near": 123,
+ "size": 210,
+ "permutations": 720
+}

@@ -1,0 +1,5 @@
+Fixture	Baseline	Information	Class	Matched probe	Repaired
+Missing sign	1.000	1.000	1.000	Reveal sign	0.000
+Additive class	1.000	0.000	1.000	Add product	0.000
+Stalled fit	1.000	0.000	0.000	Restart	0.000
+Missing support	1.000	0.000	0.000	Cover support	0.000

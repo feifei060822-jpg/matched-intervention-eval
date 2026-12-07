@@ -1,0 +1,19 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "system": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "ncps": "1.0.1",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "2.2.3",
+    "river": "0.25.0",
+    "matplotlib": "3.10.0",
+    "scikit-learn": "1.6.1",
+    "threadpoolctl": "3.5.0"
+  },
+  "device": "CPU; Intel Core i9-14900HX",
+  "cuda_used_for_ETT": false,
+  "torch_threads": 1,
+  "torch_interop_threads": 1
+}

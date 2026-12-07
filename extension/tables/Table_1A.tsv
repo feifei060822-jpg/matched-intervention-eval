@@ -1,0 +1,5 @@
+Uniform policy	Mean gain	95% interval	Wins	Losses	Ties	Holm p
+Refit	0.707	0.648 to 0.765	135	13	62	2.83e-26
+Expand	0.364	0.321 to 0.407	142	38	30	2.52e-15
+Reset	0.602	0.461 to 0.748	150	30	30	4.31e-20
+Latest label	2.862	2.710 to 3.010	181	29	0	1.90e-27

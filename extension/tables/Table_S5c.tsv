@@ -1,0 +1,21 @@
+System	Training	Shift	Q	P	ΔNMSE
+Decay	Ordinary	Stationary	0.928	0.713	−0.498
+Decay	Ordinary	Time warp	0.415	0.327	−0.240
+Decay	Ordinary	Observation	1.204	0.726	−0.248
+Decay	Ordinary	Dynamics	0.696	0.397	−0.099
+Decay	Ordinary	Target flip	0.928	−0.713	2.354
+Decay	Random reset	Stationary	0.225	0.121	−0.017
+Decay	Random reset	Time warp	−0.006	−0.007	0.008
+Decay	Random reset	Observation	0.369	0.146	0.078
+Decay	Random reset	Dynamics	0.090	0.041	0.008
+Decay	Random reset	Target flip	0.225	−0.121	0.467
+Cubic	Ordinary	Stationary	1.041	0.875	−0.708
+Cubic	Ordinary	Time warp	0.901	0.749	−0.598
+Cubic	Ordinary	Observation	1.117	0.853	−0.589
+Cubic	Ordinary	Dynamics	0.565	0.426	−0.287
+Cubic	Ordinary	Target flip	1.041	−0.875	2.790
+Cubic	Random reset	Stationary	0.328	0.179	−0.030
+Cubic	Random reset	Time warp	0.130	0.067	−0.005
+Cubic	Random reset	Observation	0.394	0.186	0.021
+Cubic	Random reset	Dynamics	0.145	0.076	−0.007
+Cubic	Random reset	Target flip	0.328	−0.179	0.686

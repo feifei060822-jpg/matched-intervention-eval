@@ -1,0 +1,4 @@
+Field policy	GRU carry	GRU reset	Logistic
+All fields	0.666	0.647	0.659
+Remove current NSW price	0.645	0.634	0.619
+Lag market fields one row	0.623	0.600	0.610

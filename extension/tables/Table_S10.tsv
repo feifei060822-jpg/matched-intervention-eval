@@ -1,0 +1,9 @@
+Output	Source or entry point
+Figs. 1, 3	Editable explanatory schematics supplied with the figure sources.
+Fig. 2; Tables 1A, S1, S1a	Core blind experiment and trial ledger; Fig. 2 uses the scored trial and uniform-policy contrasts.
+Table 1B; Table S1b	File S2: recompute.py; selector.json; all_orders.json.
+Fig. 4; Tables S2–S3b	File S2: plot_results.py and recompute.py; paired routing decisions and day losses.
+Fig. 5; Tables S4–S6a	File S2: plot_results.py and check_mechanisms.py; controlled and paired GRU records.
+Fig. 6; Tables S8–S8b	Core readout ledger; File S2: plot_results.py, prior profiles and recursion check.
+Fig. S1; Tables S7, S9–S9b; Table 2	Core partial-cue/stream records; File S2: Electricity records, run_ett.py and transformer ledgers.
+Fig. S2; Tables S11a–S12	archive_controls/plot_controls.py; extension_delta/run_delta.py and scores/; verify_v2.py.

@@ -1,0 +1,5 @@
+Backbone	Elec. params	Updates	Mean s	Gas params	Updates	Mean s
+GRU	4,098	700	1.08	11,781	350	0.56
+LSTM	8,082	700	1.28	12,126	700	1.15
+CfC	4,052	350	21.42	5,848	350	10.50
+LTC	8,190	350	104.51	11,958	700	104.59

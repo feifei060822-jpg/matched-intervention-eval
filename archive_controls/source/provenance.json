@@ -1,0 +1,33 @@
+{
+  "source_version": "1.0.0",
+  "source_doi": "10.5281/zenodo.23084786",
+  "creator": "Yifei Long",
+  "archive_sha256": "69e984d8675950a4a4e1af67ae054e6e83daeed6215fbdc0e231404096ce41f0",
+  "members": {
+    "trace.csv": {
+      "original_member": "results/conflict_mechanism_trace_v001/mechanism_trace.csv",
+      "original_member_sha256": "db382971c7c59d53fd79816f17b0b9a95e320825d4eb63ead4186e136ba1d861",
+      "extracted_sha256": "db382971c7c59d53fd79816f17b0b9a95e320825d4eb63ead4186e136ba1d861"
+    },
+    "trace_report.json": {
+      "original_member": "results/conflict_mechanism_trace_v001/report.json",
+      "original_member_sha256": "150169115e7a68daae51e3a3030fd5fd81ac891aeb132aaaa798f55002f3ab71",
+      "extracted_sha256": "150169115e7a68daae51e3a3030fd5fd81ac891aeb132aaaa798f55002f3ab71"
+    },
+    "gap.csv": {
+      "original_member": "results/formal_controlled_test_v001/analysis/timewarp_elapsed_time_contrasts.csv",
+      "original_member_sha256": "e23ed9efeae7c8946a1130d523299b55042182e3c8d00520921a2be3fab2602a",
+      "extracted_sha256": "e23ed9efeae7c8946a1130d523299b55042182e3c8d00520921a2be3fab2602a"
+    },
+    "seed_gap.csv": {
+      "original_member": "results/formal_controlled_test_v001/analysis/seed_metrics.csv",
+      "original_member_sha256": "8115a511b32f1afe12eb264e273aa2bb330b2d5545d16fd3c9e0810a8c8dc50a",
+      "extracted_sha256": "c88423a178bd8390888cfabe06c889aba42b7866178da215d7c1e5fea13f018a"
+    },
+    "time.csv": {
+      "original_member": "results/formal_real_test_v001/training_metrics.csv",
+      "original_member_sha256": "0a3c5398f1210216313b21ee96687664b4a53288c4c4ac9b4464485034b353c1",
+      "extracted_sha256": "5d9689bae1c7124f5176b831eb5d0850a0c40d47be3f0db863ab47059e2419de"
+    }
+  }
+}

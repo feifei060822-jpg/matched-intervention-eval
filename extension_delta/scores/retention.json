@@ -1,0 +1,114 @@
+[
+ {
+  "id": "ETTh1_GRU_47",
+  "validation_minimum": "persistence",
+  "candidates": [
+   {
+    "candidate": "persistence",
+    "gain_pct": 20.30083151630734,
+    "wins": 10,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   },
+   {
+    "candidate": "seasonal",
+    "gain_pct": -64.47421255994003,
+    "wins": 4,
+    "total": 17,
+    "passes_mean": false,
+    "passes_wins": false
+   },
+   {
+    "candidate": "ridge",
+    "gain_pct": -185.1793106863677,
+    "wins": 11,
+    "total": 17,
+    "passes_mean": false,
+    "passes_wins": false
+   },
+   {
+    "candidate": "EWMA",
+    "gain_pct": -9.768442998364108,
+    "wins": 5,
+    "total": 17,
+    "passes_mean": false,
+    "passes_wins": false
+   },
+   {
+    "candidate": "SGD",
+    "gain_pct": 14.164841861044344,
+    "wins": 10,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   },
+   {
+    "candidate": "ADWIN",
+    "gain_pct": -7.592021902823674,
+    "wins": 2,
+    "total": 17,
+    "passes_mean": false,
+    "passes_wins": false
+   }
+  ],
+  "test_frozen": 13.985001178148117,
+  "test_minimum": 3.874841218006151
+ },
+ {
+  "id": "ETTh2_CfC_73",
+  "validation_minimum": "persistence",
+  "candidates": [
+   {
+    "candidate": "persistence",
+    "gain_pct": 39.07529573537549,
+    "wins": 11,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   },
+   {
+    "candidate": "seasonal",
+    "gain_pct": -34.919667470913964,
+    "wins": 7,
+    "total": 17,
+    "passes_mean": false,
+    "passes_wins": false
+   },
+   {
+    "candidate": "ridge",
+    "gain_pct": 9.022172110551827,
+    "wins": 10,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   },
+   {
+    "candidate": "EWMA",
+    "gain_pct": 14.99027012094426,
+    "wins": 9,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   },
+   {
+    "candidate": "SGD",
+    "gain_pct": 20.306065253116593,
+    "wins": 9,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   },
+   {
+    "candidate": "ADWIN",
+    "gain_pct": 14.88194933707425,
+    "wins": 10,
+    "total": 17,
+    "passes_mean": true,
+    "passes_wins": false
+   }
+  ],
+  "test_frozen": 39.875770608396884,
+  "test_minimum": 12.673461923896312
+ }
+]

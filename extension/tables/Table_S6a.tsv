@@ -1,0 +1,5 @@
+System	Training	Carry 500	Reset 500	Carry 1,000	Reset 1,000
+Decay	Ordinary	4.323	1.969	4.321	2.155
+Decay	Random reset	4.325	3.858	4.321	4.353
+Cubic	Ordinary	4.476	1.685	4.477	1.768
+Cubic	Random reset	4.488	3.801	4.484	4.480

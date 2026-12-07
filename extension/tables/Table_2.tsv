@@ -1,0 +1,10 @@
+Forecast or decision	ETTh1 GRU	ETTh1 CfC	ETTh2 GRU	ETTh2 CfC
+Frozen backbone	17.68	19.31	59.53	39.92
+Persistence	3.87	3.87	12.67	12.67
+Weekly seasonal	9.43	9.43	34.19	34.19
+Multivariate ridge	5.80	5.80	38.88	38.88
+Bias smoother	4.55	4.80	16.91	15.57
+Normalized SGD	4.17	4.06	16.04	15.12
+ADWIN-triggered bias	7.14	7.83	24.49	16.91
+Locked rule	7.24	3.87	12.67	21.74
+Minimum validation MSE	3.87	3.87	12.67	12.67
